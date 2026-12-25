@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T03:45:49.977Z",
+  "updatedAt": "2026-12-25T03:46:09.968Z",
   "items": [
     {
       "id": "todo-80d54823",
@@ -10,7 +10,8 @@
       "tag": "Por verificar",
       "status": "pending",
       "createdAt": "2026-12-25T03:45:49.977Z",
-      "updatedAt": "2026-12-25T03:45:49.977Z"
+      "updatedAt": "2026-12-25T03:46:09.968Z",
+      "deleted": true
     }
   ]
 }
