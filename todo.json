@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T16:49:53.179Z",
+  "updatedAt": "2026-12-25T16:50:05.788Z",
   "items": [
     {
       "id": "todo-612376f9",
@@ -8,9 +8,9 @@
       "link": "https://www.instagram.com/share/EIzCK7kll",
       "note": "Cerca a lake tallaloko",
       "tag": "Por verificar",
-      "status": "done",
+      "status": "pending",
       "createdAt": "2026-12-25T16:44:09.196Z",
-      "updatedAt": "2026-12-25T16:49:53.179Z"
+      "updatedAt": "2026-12-25T16:50:05.788Z"
     },
     {
       "id": "todo-024414b4",
