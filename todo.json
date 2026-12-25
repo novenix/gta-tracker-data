@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T16:50:05.788Z",
+  "updatedAt": "2026-12-25T18:13:22.679Z",
   "items": [
+    {
+      "id": "todo-d57f67b7",
+      "title": "Todos muertos en una isla",
+      "link": "https://youtube.com/shorts/qNIJA2O-AU0?si=S8nEjglNFXFMrU2z",
+      "note": "",
+      "tag": "Por verificar",
+      "status": "pending",
+      "createdAt": "2026-12-25T18:13:22.679Z",
+      "updatedAt": "2026-12-25T18:13:22.679Z"
+    },
     {
       "id": "todo-612376f9",
       "title": "Cult warehousing facility",
