@@ -1,0 +1,56 @@
+# ==============================================================================
+# .gitignore — Repo 2: gta-tracker-data (PRIVADO / Catálogo + Progreso)
+# Objetivo: Mantener el repo limpio con solo activities.csv, progress.json y
+# documentación, evitando archivos lock de hojas de cálculo, tokens y basura.
+# ==============================================================================
+
+# --- CRÍTICO: Credenciales / Tokens (nunca commitear el PAT aquí tampoco) ---
+.env
+.env.*
+*.pat
+*.token
+*.key
+credentials*
+*secret*
+
+# --- Archivos temporales y bloqueos de Excel / Numbers / LibreOffice ---
+# Al abrir activities.csv en Excel/LibreOffice/Numbers se crean archivos lock/tmp
+~$*
+.~lock.*
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# --- Borradores, archivos crudos o exportaciones intermedias ---
+# Útil si trabajas versiones previas antes de reemplazar activities.csv
+*.xlsx
+*.xls
+*.numbers
+drafts/
+raw/
+scratch/
+*export*.json
+*backup*.json
+
+# --- Sistema operativo macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# --- Editores e IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Entornos/scripts locales si algún día procesas el CSV con Python/JS ---
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+*.log
