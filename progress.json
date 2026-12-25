@@ -1,11 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T04:01:15.654Z",
+  "updatedAt": "2026-12-25T04:45:19.345Z",
   "settings": {
     "jeanropkeUrl": "https://jeanropke.github.io/GTAVIMap/",
     "hideHumorByDefault": false
   },
   "items": {
+    "1": {
+      "done": true,
+      "favorite": false,
+      "skipped": false,
+      "note": "",
+      "steps": [],
+      "updatedAt": "2026-12-25T04:45:19.345Z"
+    },
     "2": {
       "done": false,
       "favorite": true,
