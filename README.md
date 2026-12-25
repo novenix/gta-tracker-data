@@ -6,7 +6,8 @@ La interfaz web pública (`gta_app_trakcer`) lee y actualiza estos archivos dire
 ## Archivos en la raíz
 
 - **`activities.csv`** — Catálogo maestro de actividades, secretos, vehículos, armas y notas (UTF-8, 14 columnas).
-- **`progress.json`** — Estado personal de progreso (`done`, `favorite`, `skipped`, `note`, `updatedAt`) y preferencias (`settings`). Lo crea y actualiza automáticamente la aplicación.
+- **`progress.json`** — Estado personal de progreso (`done`, `favorite`, `skipped`, `note`, `steps`, `updatedAt`) y preferencias (`settings`). Lo crea y actualiza automáticamente la aplicación.
+- **`todo.json`** — Buzón de ideas y enlaces rápidos por investigar antes de pasarlos a `activities.csv`. Lo crea y actualiza automáticamente la aplicación.
 
 ## Reglas al actualizar `activities.csv`
 
