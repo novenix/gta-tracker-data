@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-25T03:45:49.977Z",
+  "items": [
+    {
+      "id": "todo-80d54823",
+      "title": "Algo para comer",
+      "link": "",
+      "note": "No ni idea",
+      "tag": "Por verificar",
+      "status": "pending",
+      "createdAt": "2026-12-25T03:45:49.977Z",
+      "updatedAt": "2026-12-25T03:45:49.977Z"
+    }
+  ]
+}
