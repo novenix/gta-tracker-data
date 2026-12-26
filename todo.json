@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T04:06:53.910Z",
+  "updatedAt": "2026-12-26T20:01:50.268Z",
   "items": [
+    {
+      "id": "todo-1acd2392",
+      "title": "Recuperar stash de crew member de Billie",
+      "link": "https://www.instagram.com/share/FR-mAI6ko",
+      "note": "Dónde encontrar el stash y las recompensas?  El botín aparece en el mundo abierto justo después de completar esa misión (y sigue disponible aunque ya vayas en el Capítulo 4): 1. Ve al norte de Kelly County. Dirígete al borde oriental de Manifest Canyon, justo al norte de Frogswater y al oeste de la curva del río frente al circuito de carreras (Thrillbilly Mud Club). 2. Busca las vías del tren. Acércate al túnel ferroviario de esa zona y sigue las vías a pie. 3. Ubica la moto accidentada. Encontrarás la moto de cross azul de EJ (Maibatsu Sanchez personalizada) tirada de lado junto a las vías, la cual puedes llevarte y guardar. 4. Baja por el sendero de tierra. Justo colina abajo desde la moto hallarás el cuerpo de EJ, su pistola única (EJ's K17 Pistol, de corredera azul) y la bolsa de botín negra (Stash Bag).  Detalles clave sobre el dinero y el personaje  • Cómo cobrar el dinero: La bolsa contiene alrededor de $9,000 a $10,000 en mercancía, por lo que debes llevarla a un perista (fence) para vender su contenido y recibir el efectivo. • Destino de EJ y la banda: No existe ninguna forma de rescatar a EJ ni de evitar que caiga durante la huida. De hecho, si avanzas hasta la última misión opcional de Billy (Hometown Heroes), toda su banda muere de forma guionizada sin posibilidad de salvarlos.",
+      "tag": "Por verificar",
+      "status": "pending",
+      "createdAt": "2026-12-26T20:01:50.268Z",
+      "updatedAt": "2026-12-26T20:01:50.268Z"
+    },
     {
       "id": "todo-a9484518",
       "title": "Declase mamba gt randy para desbloquear vehículos gps rojo",
