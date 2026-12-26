@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T18:13:22.679Z",
+  "updatedAt": "2026-12-26T04:06:53.910Z",
   "items": [
+    {
+      "id": "todo-a9484518",
+      "title": "Declase mamba gt randy para desbloquear vehículos gps rojo",
+      "link": "https://www.instagram.com/share/O6hMnahwk",
+      "note": "",
+      "tag": "Por verificar",
+      "status": "pending",
+      "createdAt": "2026-12-26T04:06:53.910Z",
+      "updatedAt": "2026-12-26T04:06:53.910Z"
+    },
     {
       "id": "todo-d57f67b7",
       "title": "Todos muertos en una isla",
