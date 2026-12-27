@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T20:01:50.268Z",
+  "updatedAt": "2026-12-27T15:30:22.940Z",
   "items": [
+    {
+      "id": "todo-2fe7c77f",
+      "title": "Súper blindado 3",
+      "link": "https://www.instagram.com/share/O6hMnahwk",
+      "note": "",
+      "tag": "Por verificar",
+      "status": "pending",
+      "createdAt": "2026-12-27T06:14:57.628Z",
+      "updatedAt": "2026-12-27T06:14:57.628Z"
+    },
+    {
+      "id": "todo-0b1590f4",
+      "title": "Rutas de contenedores en Vespucci island",
+      "link": "https://www.instagram.com/share/EN08SLZXt",
+      "note": "",
+      "tag": "Por verificar",
+      "status": "pending",
+      "createdAt": "2026-12-26T20:08:34.129Z",
+      "updatedAt": "2026-12-26T20:08:34.129Z"
+    },
     {
       "id": "todo-1acd2392",
       "title": "Recuperar stash de crew member de Billie",
