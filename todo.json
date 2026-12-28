@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T15:30:22.940Z",
+  "updatedAt": "2026-12-28T19:37:34.859Z",
   "items": [
+    {
+      "id": "todo-6bd84167",
+      "title": "Casa entoldada de capri",
+      "link": "https://www.threads.com/share/GR3Uc6Upm",
+      "note": "",
+      "tag": "Por verificar",
+      "status": "pending",
+      "createdAt": "2026-12-28T19:37:34.859Z",
+      "updatedAt": "2026-12-28T19:37:34.859Z"
+    },
     {
       "id": "todo-2fe7c77f",
       "title": "Súper blindado 3",
