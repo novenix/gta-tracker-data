@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T11:39:49.170Z",
+  "updatedAt": "2026-12-29T14:22:24.113Z",
   "items": [
+    {
+      "id": "todo-3f68334e",
+      "title": "Cuevas subterráneas GTA 6",
+      "link": "https://www.instagram.com/share/GhsdO6JN6",
+      "note": "",
+      "tag": "Por verificar",
+      "status": "pending",
+      "createdAt": "2026-12-29T14:22:24.113Z",
+      "updatedAt": "2026-12-29T14:22:24.113Z"
+    },
     {
       "id": "todo-09a7d626",
       "title": "Vestidos Lucia",
