@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T11:13:29.972Z",
+  "updatedAt": "2026-12-29T11:13:56.019Z",
   "items": [
+    {
+      "id": "todo-3e9b93e5",
+      "title": "Meditar con Jason para saber del ejército",
+      "link": "https://youtube.com/post/UgkxWePICINUotjqVZji61_CBXVZRJMZdnYx?surface=shorts&data=AfvNEy6GMLWwI1d_tScEG-FPhEoDiUBJIkfrGaSmlPRk476BEdEsm2XA7jNvKTlMO_hE-3zI8jdMUB7g&si=pTLNTAgJVodwnmIQ",
+      "note": "",
+      "tag": "Por verificar",
+      "status": "pending",
+      "createdAt": "2026-12-29T11:13:56.019Z",
+      "updatedAt": "2026-12-29T11:13:56.019Z"
+    },
     {
       "id": "todo-8225d0a5",
       "title": "Bugatti super blindado final",
