@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T19:35:45.738Z",
+  "updatedAt": "2026-12-29T21:01:10.612Z",
   "items": [
+    {
+      "id": "todo-3e236191",
+      "title": "Investigación personas desaparecidas",
+      "link": "https://youtube.com/shorts/k-Qt1IcwVYY?si=RyHjX6jxaa6S7Jkx",
+      "note": "",
+      "tag": "Por verificar",
+      "status": "pending",
+      "createdAt": "2026-12-29T21:01:10.612Z",
+      "updatedAt": "2026-12-29T21:01:10.612Z"
+    },
     {
       "id": "todo-932474eb",
       "title": "Citas Jason y lucia",
