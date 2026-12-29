@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T20:45:17.236Z",
+  "updatedAt": "2026-12-29T11:13:29.972Z",
   "items": [
+    {
+      "id": "todo-8225d0a5",
+      "title": "Bugatti super blindado final",
+      "link": "https://youtube.com/shorts/Xdt48aeb2Ho?si=eD5XxNHh5YjRRhEU",
+      "note": "",
+      "tag": "Por verificar",
+      "status": "pending",
+      "createdAt": "2026-12-29T10:40:25.547Z",
+      "updatedAt": "2026-12-29T10:40:25.547Z"
+    },
     {
       "id": "todo-a35bbbb1",
       "title": "Hidden Ducati de Port gelhorn",
