@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T21:01:10.612Z",
+  "updatedAt": "2026-12-30T14:18:16.535Z",
   "items": [
+    {
+      "id": "todo-b36bf7e3",
+      "title": "Sacrificios?",
+      "link": "https://www.instagram.com/share/O6hMnahwk",
+      "note": "",
+      "tag": "Por verificar",
+      "status": "pending",
+      "createdAt": "2026-12-30T14:18:16.535Z",
+      "updatedAt": "2026-12-30T14:18:16.535Z"
+    },
     {
       "id": "todo-3e236191",
       "title": "Investigación personas desaparecidas",
