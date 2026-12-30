@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T14:18:16.535Z",
+  "updatedAt": "2026-12-30T20:30:44.057Z",
   "items": [
+    {
+      "id": "todo-20fc68e1",
+      "title": "Misión luchador lucha libre máscara",
+      "link": "https://youtube.com/shorts/5lCZKwUWitw?si=lXa27wIpeKLIRlcO",
+      "note": "",
+      "tag": "Por verificar",
+      "status": "pending",
+      "createdAt": "2026-12-30T20:30:44.057Z",
+      "updatedAt": "2026-12-30T20:30:44.057Z"
+    },
     {
       "id": "todo-b36bf7e3",
       "title": "Sacrificios?",
