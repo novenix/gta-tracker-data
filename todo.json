@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T20:30:44.057Z",
+  "updatedAt": "2026-12-31T02:45:58.764Z",
   "items": [
+    {
+      "id": "todo-5cf0f0eb",
+      "title": "Entrenamiento equilibrado",
+      "link": "https://youtube.com/shorts/jAGt0jtoiI8?si=7Fj_fJXHAgOvk0ml",
+      "note": "Que da el entrenamiento equilibrado?",
+      "tag": "Por verificar",
+      "status": "pending",
+      "createdAt": "2026-12-31T02:45:58.764Z",
+      "updatedAt": "2026-12-31T02:45:58.764Z"
+    },
     {
       "id": "todo-20fc68e1",
       "title": "Misión luchador lucha libre máscara",
