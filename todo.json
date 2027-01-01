@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T02:45:58.764Z",
+  "updatedAt": "2027-01-01T16:26:33.758Z",
   "items": [
+    {
+      "id": "todo-50592ff0",
+      "title": "Coches legendarios",
+      "link": "https://youtube.com/shorts/5PXETycgaHM?si=X2zdq3IU4aMJBGZ4",
+      "note": "Camioneta con snorkel y blindada y coche ruedas blindadas",
+      "tag": "Por verificar",
+      "status": "pending",
+      "createdAt": "2027-01-01T16:26:33.758Z",
+      "updatedAt": "2027-01-01T16:26:33.758Z"
+    },
     {
       "id": "todo-5cf0f0eb",
       "title": "Entrenamiento equilibrado",
