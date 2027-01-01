@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T16:26:33.758Z",
+  "updatedAt": "2027-01-01T16:45:52.548Z",
   "items": [
+    {
+      "id": "todo-1d5ad207",
+      "title": "Sitio que da más loot del que se puede cargar",
+      "link": "https://www.instagram.com/share/O6hMnahwk",
+      "note": "Este sitio da más loot del que se puede cargar según el video",
+      "tag": "Por verificar",
+      "status": "pending",
+      "createdAt": "2027-01-01T16:45:52.548Z",
+      "updatedAt": "2027-01-01T16:45:52.548Z"
+    },
     {
       "id": "todo-50592ff0",
       "title": "Coches legendarios",
